@@ -1,0 +1,17 @@
+# Quick Setup
+
+1. Install Node.js 18+
+2. Open CMD in this folder
+3. Run:
+npm install
+
+4. Rename:
+.env.example -> .env
+
+5. Put your Discord bot token inside .env
+
+6. Deploy commands:
+node src/deploy-commands.js
+
+7. Start bot:
+npm start

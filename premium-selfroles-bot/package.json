@@ -1,0 +1,36 @@
+{
+  "name": "premium-selfroles-bot",
+  "version": "1.0.0",
+  "description": "Professional Discord Self-Roles Bot with modern design and advanced features",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "self-roles",
+    "discord.js",
+    "moderation"
+  ],
+  "author": "Premium Bot Development",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "quick.db": "^9.1.7",
+    "better-sqlite3": "^9.4.3",
+    "ms": "^2.1.3",
+    "chalk": "^4.1.2",
+    "figlet": "^1.7.0",
+    "moment": "^2.30.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
